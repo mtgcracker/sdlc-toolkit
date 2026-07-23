@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Per-project SDLC config (this is generated per consuming project, not committed here)
+sdlc.config.json
+
+# Claude Code local machine state (never commit these)
+.claude/settings.local.json
+.claude/backups/
+.claude/cache/
+.claude/history.jsonl
+.claude/projects/
+.claude/todos/
+.claude/shell-snapshots/

@@ -1,0 +1,17 @@
+{
+  "$comment": "Copy to sdlc.config.json in your project root (or run /sdlc-init). Every command is optional; empty strings are skipped, so this stays stack-agnostic. The example values below are for a Node project — replace them with your stack's commands. commands.format may contain a {file} placeholder for per-file formatting.",
+  "commands": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "test": "npm test",
+    "lint": "npm run lint",
+    "format": "npx prettier --write {file}",
+    "typecheck": "npm run typecheck",
+    "start": "npm start",
+    "deploy": ""
+  },
+  "conventions": {
+    "commitStyle": "conventional",
+    "branchPrefixes": ["feat", "fix", "chore", "docs", "refactor", "test"]
+  }
+}

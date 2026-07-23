@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "sdlc-toolkit",
+  "version": "0.1.0",
+  "description": "A stack-agnostic Claude Code toolkit for the full software development lifecycle: design, implement, review, deploy, and maintain software following engineering best practices.",
+  "owner": {
+    "name": "Michael Graham",
+    "email": "michael.graham.us@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "sdlc-toolkit",
+      "description": "Agents, commands, skills, and advisory hooks that guide a professional SDLC workflow from design through maintenance.",
+      "source": "./plugins/sdlc-toolkit",
+      "category": "development"
+    }
+  ]
+}

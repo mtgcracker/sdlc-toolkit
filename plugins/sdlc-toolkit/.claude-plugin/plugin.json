@@ -1,0 +1,20 @@
+{
+  "name": "sdlc-toolkit",
+  "version": "0.1.0",
+  "description": "Stack-agnostic SDLC workflow for Claude Code: 6 specialist agents, 8 slash commands, 6 best-practice skills, and 3 advisory hooks covering design, implementation, testing, review, security, deployment, and maintenance.",
+  "author": {
+    "name": "Michael Graham",
+    "email": "michael.graham.us@gmail.com"
+  },
+  "homepage": "https://github.com/michael-graham/sdlc-toolkit",
+  "license": "MIT",
+  "keywords": [
+    "sdlc",
+    "software-engineering",
+    "best-practices",
+    "code-review",
+    "testing",
+    "security",
+    "devops"
+  ]
+}
