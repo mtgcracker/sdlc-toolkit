@@ -19,7 +19,18 @@ try {
   const format = cfg?.commands?.format;
   if (!format || typeof format !== "string") noop();
 
-  const quoted = `"${filePath.replace(/"/g, '\\"')}"`;
+  // filePath is the only untrusted input here (it names the file Claude just edited, which a malicious
+  // repo could influence). The formatter is run through a shell — needed for cross-platform command
+  // resolution, e.g. `npx` resolving to `npx.cmd` on Windows — so quoting alone cannot be trusted to
+  // neutralize shell metacharacters ($, backticks, ;, |, &, ...). Instead, reject any path outside a
+  // strict allowlist (and any control characters) and skip formatting. This hook is advisory, so not
+  // formatting an oddly-named file is a safe outcome. (The `format` string itself is developer-authored
+  // project config in sdlc.config.json — trusted at the same level as a package.json script.)
+  const SAFE_PATH = /^[A-Za-z0-9 _\-./\\:@+=%,]+$/;
+  const CONTROL_CHARS = /[\x00-\x1F\x7F]/;
+  if (!SAFE_PATH.test(filePath) || CONTROL_CHARS.test(filePath)) noop();
+
+  const quoted = `"${filePath}"`; // quote to tolerate spaces; shell metacharacters already excluded above
   const command = format.includes("{file}")
     ? format.split("{file}").join(quoted)
     : `${format} ${quoted}`;
