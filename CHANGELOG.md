@@ -24,5 +24,5 @@ All notable changes to this project are documented here. The format follows
 - Documentation: `README.md`, `docs/sdlc-methodology.md`, `CONTRIBUTING.md`, and a shippable
   `template/CLAUDE.md` engineering guide.
 
-[Unreleased]: https://github.com/michael-graham/sdlc-toolkit/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/michael-graham/sdlc-toolkit/releases/tag/v0.1.0
+[Unreleased]: https://github.com/mtgcracker/sdlc-toolkit/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/mtgcracker/sdlc-toolkit/releases/tag/v0.1.0

@@ -28,7 +28,7 @@ in a small [`sdlc.config.json`](#project-config-sdlcconfigjson) that the command
 ### Option A — as a plugin (recommended)
 
 ```
-/plugin marketplace add michael-graham/sdlc-toolkit
+/plugin marketplace add mtgcracker/sdlc-toolkit
 /plugin install sdlc-toolkit@sdlc-toolkit
 ```
 
